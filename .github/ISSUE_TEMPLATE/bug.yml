@@ -1,0 +1,16 @@
+name: Something is wrong
+description: A sound, a panel or a button that does not do what it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What happened?", description: "And what did you expect?" }
+    validations: { required: true }
+  - type: textarea
+    id: how
+    attributes: { label: "How can we see it too?", description: "The steps, or attach the song as a .meloband file" }
+    validations: { required: true }
+  - type: textarea
+    id: where
+    attributes: { label: "Where?", description: "Mac, Windows, Linux or app.meloband.com, and the version from About MeloBand" }
+    validations: { required: false }

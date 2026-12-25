@@ -1,0 +1,8 @@
+name: Something is missing
+description: A feature, an instrument, a scale
+labels: [idea]
+body:
+  - type: textarea
+    id: want
+    attributes: { label: "What do you want to do?", description: "The music you are making and where you got stuck" }
+    validations: { required: true }
