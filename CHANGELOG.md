@@ -1,5 +1,38 @@
 # Changelog
 
+## [0.7.0](https://github.com/novincode/meloband/releases/tag/v0.7.0) · Shape every sound
+
+<sub>2026-12-26</sub>
+
+### Sound shape
+- **How long you hear a note, drawn.** Pull on the picture to hold a note longer, let it ring, add echoes, vibrato or a pedal. Press Shift H.
+- It works on every instrument, and on what you picked: a track, a clip, a few bars or one note.
+- It is on the free instrument pages too.
+
+### Arrows that make sense
+- **Shift and the arrows move** clips, bars and notes.
+- **⌘ (or Ctrl) with left and right jumps the playhead** to the next start or end. With up and down it makes what you picked louder or quieter.
+- **Alt and the arrows copy** what you picked, however much it is.
+
+### Louder and quieter on the sheet
+- Click a bar to pick it, then pull its small handle up or down. Every note shows how loud it is while you do, and it fades away after.
+
+### Patterns you can see and leave
+- Copies in the timeline carry a mark. **Click it to let a copy go its own way**, and click again to follow the pattern.
+- Copies of notes inside a clip are plain notes now.
+
+### One carol, three worlds
+- Carol of the Bells for choir and orchestra, as dark trap and as festival house, all on the same clock. Open any of them from Home.
+- Every song is mastered to one steady loudness, and Silent Night lost the click that sounded like a metronome.
+
+### Faster
+- The studio loads only what you open, and opens from your computer the next time.
+- On our site the studio rests when you scroll away, and the keyboard works as soon as the pointer is over it.
+
+### Fixed
+- Acoustic drums have a real cross-stick. It used to sound like a metronome.
+- Echoes and long notes no longer cut each other off.
+
 ## [0.6.0](https://github.com/novincode/meloband/releases/tag/v0.6.0) · Your files, your folders, your plugins
 
 <sub>2026-12-25</sub>

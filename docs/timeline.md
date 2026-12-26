@@ -18,7 +18,9 @@ Press the ruler or an empty spot to put the playhead there; hold <kbd>Shift</kbd
 |---|---|
 | Move | Drag the clip |
 | Copy | <kbd>Alt</kbd>-drag, or <kbd>⌘</kbd> <kbd>D</kbd>. Copies stay [one pattern](patterns.md) |
-| Move with the keys | <kbd>⌘</kbd> and the arrows; add <kbd>⇧</kbd> for a whole bar |
+| Move with the keys | <kbd>⇧</kbd> and the arrows; add <kbd>⌘</kbd> for a whole bar |
+| Copy with the keys | <kbd>Alt</kbd> and the arrows |
+| Jump the playhead | <kbd>⌘</kbd> <kbd>←</kbd> <kbd>→</kbd> to the next start or end |
 | Pick another clip | The arrows alone. They never change the song |
 | Trim | Drag either edge |
 | Split at the playhead | <kbd>⌘</kbd> <kbd>E</kbd>, or the split tool (<kbd>C</kbd>) |

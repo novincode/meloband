@@ -22,6 +22,7 @@ One short page for each part of the studio. New here? Read [Getting started](get
 | [Keys, MIDI and recording](keys.md) | Play instruments with your computer keyboard, touch or a MIDI controller, and record MIDI and audio. |
 | [Patterns](patterns.md) | Copies that follow each other. Change one and all of them change, or make one unique. |
 | [Recording your moves](moves.md) | Turn knobs and faders while the song plays and keep what your hands did. |
+| [Sound shape](sound-shape.md) | How long you hear a note. Hold it longer, let it ring, add echoes, vibrato or a pedal, on any instrument. |
 
 ## Shape the sound
 

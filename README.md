@@ -8,7 +8,7 @@
 
 <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-mac-arm64.dmg"><img src="images/mac.png" alt="Download for Mac" width="170"></a> <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-win-x64.exe"><img src="images/windows.png" alt="Download for Windows" width="186"></a> <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-linux-x86_64.AppImage"><img src="images/linux.png" alt="Download for Linux" width="170"></a>
 
-**[Website](https://meloband.com)** · **[Docs](docs/README.md)** · **[What is new in 0.6.0](CHANGELOG.md)** · **[All downloads](#download)** · **[Report a bug](https://github.com/novincode/meloband/issues)**
+**[Website](https://meloband.com)** · **[Docs](docs/README.md)** · **[What is new in 0.7.0](CHANGELOG.md)** · **[All downloads](#download)** · **[Report a bug](https://github.com/novincode/meloband/issues)**
 
 </div>
 
@@ -64,7 +64,7 @@ Float any panel, or move it to another display. It keeps playing, moving and ans
 
 ### Start from a finished song
 
-30 productions come with the studio, from orchestral trap to bossa nova and Persian house. Open one, see how it was built, and change anything.
+32 productions come with the studio, from orchestral trap to bossa nova and Persian house. Open one, see how it was built, and change anything.
 
 <img src="images/library.webp" alt="The library of songs made in MeloBand">
 
@@ -116,6 +116,7 @@ What the app adds to the studio at [app.meloband.com](https://app.meloband.com):
 - [Keys, MIDI and recording](docs/keys.md) · Play instruments with your computer keyboard, touch or a MIDI controller, and record MIDI and audio.
 - [Patterns](docs/patterns.md) · Copies that follow each other. Change one and all of them change, or make one unique.
 - [Recording your moves](docs/moves.md) · Turn knobs and faders while the song plays and keep what your hands did.
+- [Sound shape](docs/sound-shape.md) · How long you hear a note. Hold it longer, let it ring, add echoes, vibrato or a pedal, on any instrument.
 
 **Shape the sound**
 

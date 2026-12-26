@@ -12,7 +12,7 @@ Double-click a MIDI clip to open it in the note editor. Its time axis is linked 
 | Split | <kbd>C</kbd> | Slice a note in two |
 | Erase | <kbd>X</kbd> | Click or drag over notes to remove them |
 
-Drag a note to move it, drag its edge to resize it, <kbd>Alt</kbd>-drag to copy. The arrows alone pick the next note. <kbd>⌘</kbd> with the arrows moves it by a grid step or a semitone, <kbd>⌘</kbd> <kbd>⇧</kbd> by a bar or an octave, and <kbd>Alt</kbd> <kbd>⇧</kbd> makes it shorter or longer.
+Drag a note to move it, drag its edge to resize it, <kbd>Alt</kbd>-drag to copy. The arrows alone pick the next note. <kbd>⇧</kbd> with the arrows moves it by a grid step or a semitone, <kbd>⌘</kbd> <kbd>⇧</kbd> by a bar or an octave, <kbd>Alt</kbd> copies it that way, <kbd>⌘</kbd> with up and down makes it louder or quieter, and <kbd>Alt</kbd> <kbd>⇧</kbd> makes it shorter or longer.
 
 ## Transform
 

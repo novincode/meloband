@@ -34,6 +34,7 @@ They mean the same in every panel. Alone they only look around: nothing in the s
 
 | Action | Shortcut |
 |---|---|
+| Sound shape | <kbd>⇧</kbd> <kbd>H</kbd> |
 | Undo | <kbd>⌘</kbd> <kbd>Z</kbd> |
 | Redo | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>Z</kbd> or <kbd>⌘</kbd> <kbd>Y</kbd> |
 | Cut | <kbd>⌘</kbd> <kbd>X</kbd> |

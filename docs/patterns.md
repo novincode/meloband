@@ -6,17 +6,19 @@ A pattern is one idea used in many places. A drum loop, a bass line, a vocal tak
 
 ## Making one
 
-Copy something. <kbd>Alt</kbd>-drag a clip, press <kbd>⌘</kbd> <kbd>D</kbd> or paste it, and the copies are one pattern: change a note in one and it changes in all of them. Select one and the others light up, with their name and how many there are.
+Copy something. <kbd>Alt</kbd>-drag a clip, press <kbd>Alt</kbd> with an arrow or <kbd>⌘</kbd> <kbd>D</kbd>, or paste it, and the copies are one pattern: change a note in one and it changes in all of them. Select one and the others light up, with their name and how many there are.
 
 Select several clips and right-click to turn them into one pattern together.
 
 ## Phrases
 
-Inside the [note editor](editor.md) the same works for notes. Copies of a few notes stay linked, also when a copy sits higher or lower: it keeps its own place and follows the shape.
+Inside the [note editor](editor.md), pick a few notes and right-click to make them a pattern too. Copies you drag or make with the arrows are plain notes; duplicates of a phrase of a few notes stay linked, also when a copy sits higher or lower: it keeps its own place and follows the shape.
 
 ## Making one unique
 
-Right-click a copy and choose **Make unique**, or press <kbd>⌘</kbd> <kbd>Alt</kbd> <kbd>U</kbd>. It keeps its notes and goes its own way. The other copies stay together.
+Each copy carries a small mark next to its name. Point at it or pick the clip and it becomes a link: click to let the copy go. Click again to follow the pattern once more. With several picked, one click releases them all.
+
+You can also right-click and choose **Make unique**, or press <kbd>⌘</kbd> <kbd>Alt</kbd> <kbd>U</kbd>. It keeps its notes and goes its own way. The other copies stay together.
 
 To make every copy independent from the start, turn off **Copies follow each other** in <kbd>⌘</kbd> <kbd>K</kbd>.
 

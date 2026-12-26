@@ -10,6 +10,10 @@ The **Keys** dock (<kbd>Alt</kbd> <kbd>5</kbd>) is a playable surface for the se
 
 The <kbd>A</kbd> row plays white keys and the <kbd>W</kbd> row plays black keys, like a piano. The <kbd>Q</kbd> row plays an octave up. Microtonal scales mark bent notes on the keys, and an optional row adds a key between every two keys for quarter tones.
 
+## Ring and pedal
+
+The curve button opens [Sound shape](sound-shape.md): how long the instrument rings, echoes and sings, for what you play and what you recorded.
+
 ## MIDI controllers
 
 Connect a controller over USB or Bluetooth and it works: notes, velocity, sustain pedal and pitch bend. Connect it before or after opening the studio.

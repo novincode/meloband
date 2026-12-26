@@ -32,4 +32,4 @@ The **Scope** panel (<kbd>Alt</kbd> <kbd>6</kbd>) shows the spectrum, a spectrog
 
 ---
 
-← [Recording your moves](moves.md) · [All docs](README.md) · [Instruments and library](library.md) →
+← [Sound shape](sound-shape.md) · [All docs](README.md) · [Instruments and library](library.md) →

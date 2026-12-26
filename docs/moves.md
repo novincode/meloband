@@ -22,4 +22,4 @@ Moves are drawn on the clip or track they belong to, and moves on the master bel
 
 ---
 
-← [Patterns](patterns.md) · [All docs](README.md) · [Mixer and effects](mixer.md) →
+← [Patterns](patterns.md) · [All docs](README.md) · [Sound shape](sound-shape.md) →
