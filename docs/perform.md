@@ -46,4 +46,4 @@ Each row of the keyboard has one job.
 
 ---
 
-← [EQ, dynamics, Room and Spectral Editor](sound-tools.md) · [All docs](README.md) · [AI agents and MCP](agents.md) →
+← [EQ, dynamics, Room and Spectral Editor](sound-tools.md) · [All docs](README.md) · [Plugins and packs](plugins.md) →

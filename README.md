@@ -8,7 +8,7 @@
 
 <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-mac-arm64.dmg"><img src="images/mac.png" alt="Download for Mac" width="170"></a> <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-win-x64.exe"><img src="images/windows.png" alt="Download for Windows" width="186"></a> <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-linux-x86_64.AppImage"><img src="images/linux.png" alt="Download for Linux" width="170"></a>
 
-**[Website](https://meloband.com)** · **[Docs](docs/README.md)** · **[What is new in 0.5.0](CHANGELOG.md)** · **[All downloads](#download)** · **[Report a bug](https://github.com/novincode/meloband/issues)**
+**[Website](https://meloband.com)** · **[Docs](docs/README.md)** · **[What is new in 0.6.0](CHANGELOG.md)** · **[All downloads](#download)** · **[Report a bug](https://github.com/novincode/meloband/issues)**
 
 </div>
 
@@ -64,9 +64,15 @@ Float any panel, or move it to another display. It keeps playing, moving and ans
 
 ### Start from a finished song
 
-27 productions come with the studio, from orchestral trap to bossa nova and Persian house. Open one, see how it was built, and change anything.
+30 productions come with the studio, from orchestral trap to bossa nova and Persian house. Open one, see how it was built, and change anything.
 
 <img src="images/library.webp" alt="The library of songs made in MeloBand">
+
+### Bring your own sounds, and your own tools
+
+Add the sample folders on your computer to the library and drag from them as they are. Drop a **pack** on the window to add effects, instruments, panels or tools, see what it may do before it runs, or write one yourself with a little HTML and JavaScript.
+
+[Sounds on your computer](docs/library.md) · [Plugins and packs](docs/plugins.md) · [Your songs in folders](docs/home.md)
 
 ### Play it live, or hand it to an agent
 
@@ -99,6 +105,7 @@ What the app adds to the studio at [app.meloband.com](https://app.meloband.com):
 - [Getting started](docs/getting-started.md) · Open the studio, make a beat, play a melody over it and export the song, in about five minutes.
 - [Desktop app](docs/desktop.md) · MeloBand for Mac, Windows and Linux: song files, a native menu, buffer size and windows on every screen.
 - [Panels, windows and screens](docs/windows.md) · Fill the screen with one panel, float it, or move it to a second display.
+- [Your songs](docs/home.md) · Keep songs in folders, select many at once, cut, copy and paste them, and get back what you threw away.
 
 **Make music**
 
@@ -113,10 +120,11 @@ What the app adds to the studio at [app.meloband.com](https://app.meloband.com):
 **Shape the sound**
 
 - [Mixer and effects](docs/mixer.md) · Channel strips, dB faders, sends and returns, groups, device chains and the effects list.
-- [Instruments and library](docs/library.md) · Browse instruments, effects, scales, rhythms and sound starters; audition before you add.
+- [Instruments and library](docs/library.md) · Browse instruments, effects, scales and rhythms, use the sound folders on your computer, and hear everything before you add it.
 - [World scales and microtones](docs/world-scales.md) · Maqam, dastgah, makam, raga, gamelan and more, with real microtones, on native instruments.
 - [EQ, dynamics, Room and Spectral Editor](docs/sound-tools.md) · The large live pictures: shape a sound by dragging what you see.
 - [Perform](docs/perform.md) · Play your own song live. Leap between sections on the beat, cut channels, sweep a filter, kill bands, roll and throw echoes, without changing the song.
+- [Plugins and packs](docs/plugins.md) · Add effects, instruments, sounds, panels and tools from a zip or a folder, choose which panel opens, and write your own.
 
 **Agents**
 

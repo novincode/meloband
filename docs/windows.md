@@ -23,4 +23,4 @@ Turn on **Icon-only rails** from <kbd>⌘</kbd> <kbd>K</kbd> to make the rails n
 
 ---
 
-← [Desktop app](desktop.md) · [All docs](README.md) · [Timeline and arrangement](timeline.md) →
+← [Desktop app](desktop.md) · [All docs](README.md) · [Your songs](home.md) →

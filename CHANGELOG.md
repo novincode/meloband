@@ -1,5 +1,38 @@
 # Changelog
 
+## [0.6.0](https://github.com/novincode/meloband/releases/tag/v0.6.0) · Your files, your folders, your plugins
+
+<sub>2026-12-25</sub>
+
+### Your songs
+- **Home works like the files on your computer.** Put songs in folders, select many with Shift or a box, cut, copy, paste and drag them. Deleted songs wait in the trash, and Undo brings a move back.
+- Renaming a song keeps everything where it was.
+
+### Your sounds
+- **Sounds on this computer:** add your sample folders to the library and browse them as they are, folders inside folders. Hear a file, then drag it into the song. New files appear by themselves.
+- **Turn a folder into an instrument.** Notes in the file names become keys, and kicks, snares and hats become a kit.
+
+### Plugins
+- **Packs** add effects, instruments, sounds, panels and tools. Drop a zip or a folder on the window. You see who made it and what it may do before it runs.
+- **Another panel for what you already have.** Right-click a device to choose which one opens.
+- **Hide what you don't use** from the instrument and effect lists.
+- **Write your own** with plain HTML and a little JavaScript. A linked folder updates in the open studio each time you save. An agent can write one for you too.
+
+### Three Christmas songs
+- **Carol of the Bells** for choir and orchestra, **Jingle Bells** at one in the morning in a hotel bar, and **Silent Night**, slow and snowed in. Open any of them to see how it was made.
+
+### Better panels
+- Chord cards show the notes on a small keyboard, lit as they play.
+- **Notes and chords are written in your key:** B♭ and E♭ in B♭ major, F♯ in G minor, in every panel.
+- Duck and Room keep their picture clear in small windows, and labels no longer run into each other.
+
+### Fixed
+- Searching for an instrument by its nickname finds it: vibes, uke, wurli, Hammond, qanun.
+- The top bar keeps the song position readable in a small window, and clip names are no longer cut off at the bottom.
+- Naming things works again in the desktop app.
+- A song that uses a pack you don't have opens and keeps its settings.
+- Steps such as octave read +1 and 0, not note names.
+
 ## [0.5.0](https://github.com/novincode/meloband/releases/tag/v0.5.0) · Patterns, real instruments under your hands, and a studio that opens at once
 
 <sub>2026-12-25</sub>

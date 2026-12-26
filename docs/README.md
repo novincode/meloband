@@ -9,6 +9,7 @@ One short page for each part of the studio. New here? Read [Getting started](get
 | [Getting started](getting-started.md) | Open the studio, make a beat, play a melody over it and export the song, in about five minutes. |
 | [Desktop app](desktop.md) | MeloBand for Mac, Windows and Linux: song files, a native menu, buffer size and windows on every screen. |
 | [Panels, windows and screens](windows.md) | Fill the screen with one panel, float it, or move it to a second display. |
+| [Your songs](home.md) | Keep songs in folders, select many at once, cut, copy and paste them, and get back what you threw away. |
 
 ## Make music
 
@@ -27,10 +28,11 @@ One short page for each part of the studio. New here? Read [Getting started](get
 | Page | What is in it |
 | --- | --- |
 | [Mixer and effects](mixer.md) | Channel strips, dB faders, sends and returns, groups, device chains and the effects list. |
-| [Instruments and library](library.md) | Browse instruments, effects, scales, rhythms and sound starters; audition before you add. |
+| [Instruments and library](library.md) | Browse instruments, effects, scales and rhythms, use the sound folders on your computer, and hear everything before you add it. |
 | [World scales and microtones](world-scales.md) | Maqam, dastgah, makam, raga, gamelan and more, with real microtones, on native instruments. |
 | [EQ, dynamics, Room and Spectral Editor](sound-tools.md) | The large live pictures: shape a sound by dragging what you see. |
 | [Perform](perform.md) | Play your own song live. Leap between sections on the beat, cut channels, sweep a filter, kill bands, roll and throw echoes, without changing the song. |
+| [Plugins and packs](plugins.md) | Add effects, instruments, sounds, panels and tools from a zip or a folder, choose which panel opens, and write your own. |
 
 ## Agents
 

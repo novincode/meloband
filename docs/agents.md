@@ -26,4 +26,4 @@ With no studio linked, the same server runs operations on an in-memory project a
 
 ---
 
-← [Perform](perform.md) · [All docs](README.md) · [Export](export.md) →
+← [Plugins and packs](plugins.md) · [All docs](README.md) · [Export](export.md) →

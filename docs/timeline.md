@@ -52,4 +52,4 @@ Press <kbd>A</kbd> to show automation lanes. Any parameter (volume, pan, sends, 
 
 ---
 
-← [Panels, windows and screens](windows.md) · [All docs](README.md) · [Note editor (piano roll)](editor.md) →
+← [Your songs](home.md) · [All docs](README.md) · [Note editor (piano roll)](editor.md) →
