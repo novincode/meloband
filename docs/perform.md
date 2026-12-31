@@ -14,7 +14,7 @@ The pads are the sections on your [timeline](timeline.md). A song without sectio
 
 ## Channels
 
-Each track has a pad, and a group has one pad for all of its tracks. The first ten are on <kbd>Q</kbd> to <kbd>P</kbd>.
+Each track has a pad, and a group has one pad for all of its tracks. A pad glows with what its track is playing. The first ten are on <kbd>Q</kbd> to <kbd>P</kbd>.
 
 - **Tap** to take a channel out or bring it back
 - **Hold** to change it only while you hold

@@ -4,11 +4,11 @@ Channel strips, dB faders, sends and returns, groups, device chains and the effe
 
 ![The Parametric EQ over a live spectrum](../images/eq.webp)
 
-Open the mixer from the bottom bar. Each track has a channel strip; groups, returns and the master sit to the right.
+Open the mixer from the bottom bar. Each track has a strip in its own color; groups, returns and the master sit to the right. Double-click an empty spot to go to the master.
 
 ## Channel strips
 
-Faders are in decibels with true meters. Pan is equal-power. Every strip has mute, solo, an insert chain and sends to returns. Double-click any control to reset it, drag with <kbd>Shift</kbd> for fine moves, or just type a value.
+The level is the tile at the bottom of the strip: drag anywhere on it, and its color rises to where you set it, with a true meter beside it. Levels are in decibels. The box beside the number keeps the highest peak; click it to start over. Pan is equal-power. Every strip has mute, solo, an insert chain and sends to returns. Double-click any control to reset it, drag with <kbd>Shift</kbd> for fine moves, or just type a value.
 
 ## Device chains
 
@@ -16,7 +16,7 @@ The **Devices** dock shows the focused track's chain left to right: its instrume
 
 ## Effects
 
-Parametric EQ, filter, compressor, gate, limiter, duck, reverb, room, delay, chorus, phaser, tremolo/autopan, saturation, guitar amp, bitcrusher, pitch correction, harmonizer, pitch shift, formant, doubler, vocoder, de-esser, stereo width and utility.
+Parametric EQ, filter, compressor, gate, limiter, duck, reverb, room, delay, chorus, phaser, tremolo/autopan, saturation, guitar amp, bitcrusher, [Siren](sound-tools.md#siren) for voices, pitch correction, harmonizer, pitch shift, formant, doubler, vocoder, de-esser, stereo width and utility.
 
 **Duck** turns a track down each time a kick plays. It follows the kicks in all your drum tracks from the start, or one track you choose. Set how far it dips and how fast it comes back. A muted drum track still counts, so a silent kick can drive the pump.
 

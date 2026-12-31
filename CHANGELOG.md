@@ -1,5 +1,37 @@
 # Changelog
 
+## [0.8.0](https://github.com/novincode/meloband/releases/tag/v0.8.0) · Instruments with a hand on them
+
+<sub>2026-12-31</sub>
+
+### Instruments that feel played
+- **A handpan from a real Hang.** Touch it in the middle or at the edge, with a pad or a knuckle, leave your hand on it, and decide how much of the octave, the fifth and the steel you hear. It is in tune on every key.
+- **Strings, winds and voices move like people.** The hand arrives, vibrato is never the same twice, and near notes are fingered, not slid. **Humanize** sets how much, and the bow can lift at the end so the string rings on.
+- **Ornaments:** lean, mordent, turn, trill, flip and more, each played the way that instrument would.
+- **Playing styles** in one word, from Lyrical to Folk to On fire. They are in the presets.
+- **New:** solo cello, Native American flute, and setar, tar and santur from strokes of real players.
+- **The kalimba has its back hole.** Turn up **Wave** and a finger moves over it.
+
+### Siren, for your voice
+- **From a bedroom recording to a finished vocal.** Put it on a voice and press **Set it up**. It listens, then sets itself for that singer.
+- **Sing live** to hear yourself through it. The take is always kept clean.
+
+### Notes
+- **Chop, strum, roll, arpeggio, length, loudness, chance and range**, each with a picture of what it will do. Press Alt U for Chop, Alt S for Strum, Alt A for Arpeggio.
+- **Hum it or beatbox it,** and let an instrument play the recording.
+
+### Bring your songs
+- **Open songs from other apps:** DAWproject, Ableton Live sets and MIDI.
+- **Recordings can follow the tempo** or keep their own speed.
+
+### Work with any AI
+- **One link connects ChatGPT, Claude or another AI** to the open studio. Open Agents, then Connect.
+- They can use every new control here, and are told when to.
+
+### Fixed
+- Setar, tar and harp no longer slide between notes like a violin.
+- Plucked and struck instruments are in tune key by key.
+
 ## [0.7.0](https://github.com/novincode/meloband/releases/tag/v0.7.0) · Shape every sound
 
 <sub>2026-12-26</sub>

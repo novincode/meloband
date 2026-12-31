@@ -6,7 +6,7 @@ A **pack** can bring effects, instruments, sounds, panels and tools. Everything 
 
 ## Installing
 
-Drop a zip or a folder on the window, or open **Library → Packs → Install a pack**. When a pack brings code, MeloBand shows who made it, what it adds and what it may do, and waits for your yes.
+Drop a zip or a folder on the window, or open **Instruments → Packs → Install a pack**. When a pack brings code, MeloBand shows who made it, what it adds and what it may do, and waits for your yes.
 
 - **A folder stays linked:** change a file in it and the pack updates in the open studio.
 - **Plain sounds work too.** A folder of files named by note (`Piano_C3.wav`) becomes an instrument, and one with kicks, snares and hats becomes a drum kit.

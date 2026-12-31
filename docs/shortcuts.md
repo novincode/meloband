@@ -49,7 +49,8 @@ They mean the same in every panel. Alone they only look around: nothing in the s
 | Group | <kbd>⌘</kbd> <kbd>G</kbd> |
 | Ungroup | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>G</kbd> |
 | Make unique | <kbd>⌘</kbd> <kbd>Alt</kbd> <kbd>U</kbd> |
-| Nest into one clip | <kbd>⌘</kbd> <kbd>Alt</kbd> <kbd>G</kbd> |
+| Turn into a timeline | <kbd>⌘</kbd> <kbd>Alt</kbd> <kbd>G</kbd> |
+| Paste where it was copied | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>V</kbd> |
 | Open clip or note | <kbd>Enter</kbd> |
 | Mute / unmute | <kbd>0</kbd> or <kbd>M</kbd> |
 
@@ -59,8 +60,19 @@ They mean the same in every panel. Alone they only look around: nothing in the s
 |---|---|
 | Quantize | <kbd>Q</kbd> |
 | Connect notes | <kbd>J</kbd> |
+| Shape connections | <kbd>Alt</kbd> <kbd>J</kbd> |
 | Disconnect notes | <kbd>⇧</kbd> <kbd>J</kbd> |
+| Chop | <kbd>Alt</kbd> <kbd>U</kbd> |
+| Chop at the grid | <kbd>⌘</kbd> <kbd>U</kbd> |
+| Strum | <kbd>Alt</kbd> <kbd>S</kbd> |
+| Roll | <kbd>Alt</kbd> <kbd>F</kbd> |
+| Length | <kbd>Alt</kbd> <kbd>L</kbd> |
+| Loudness | <kbd>Alt</kbd> <kbd>X</kbd> |
+| Chance | <kbd>Alt</kbd> <kbd>R</kbd> |
+| Range | <kbd>Alt</kbd> <kbd>K</kbd> |
+| Select the others | <kbd>⇧</kbd> <kbd>I</kbd> |
 | Play like a musician | <kbd>⇧</kbd> <kbd>P</kbd> |
+| Arpeggio | <kbd>Alt</kbd> <kbd>A</kbd> |
 | Tie to the next note | <kbd>T</kbd> |
 
 ## Tools
@@ -82,7 +94,8 @@ They mean the same in every panel. Alone they only look around: nothing in the s
 
 | Action | Shortcut |
 |---|---|
-| Library | <kbd>⌘</kbd> <kbd>1</kbd> |
+| Instruments | <kbd>⌘</kbd> <kbd>1</kbd> |
+| Library | <kbd>⌘</kbd> <kbd>6</kbd> |
 | Agent | <kbd>⌘</kbd> <kbd>2</kbd> |
 | Chords & theory | <kbd>⌘</kbd> <kbd>3</kbd> |
 | Project & arrangement | <kbd>⌘</kbd> <kbd>4</kbd> |
@@ -117,7 +130,7 @@ They mean the same in every panel. Alone they only look around: nothing in the s
 | Action | Shortcut |
 |---|---|
 | Add track | <kbd>⇧</kbd> <kbd>T</kbd> or <kbd>⌘</kbd> <kbd>T</kbd> |
-| New audio track | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>U</kbd> |
+| New microphone track | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>U</kbd> |
 | Solo | <kbd>⇧</kbd> <kbd>S</kbd> |
 
 ## File

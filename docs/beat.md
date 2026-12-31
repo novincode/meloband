@@ -14,7 +14,7 @@ Click a step to add a hit, click again to remove it. Drag across steps to paint.
 
 ## Rhythm bank
 
-Drop a named rhythm (for example *maqsum*) into a drum clip from the library. Agents can do the same with the `theory_rhythm` tool.
+Agents can write a named rhythm (for example *maqsum*) into a drum clip with the `theory_rhythm` tool.
 
 ## Feel
 

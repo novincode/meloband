@@ -15,4 +15,4 @@ A new song goes into the folder you are in. Drop `.meloband` files on Home to ad
 
 ---
 
-← [Panels, windows and screens](windows.md) · [All docs](README.md) · [Timeline and arrangement](timeline.md) →
+← [Panels, windows and screens](windows.md) · [All docs](README.md) · [Coming from another app](other-apps.md) →

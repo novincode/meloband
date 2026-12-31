@@ -1,6 +1,6 @@
 # Timeline and arrangement
 
-Tracks, clips, nested sequences, groups, sections and automation on the arrangement timeline.
+Tracks, clips, timelines inside timelines, groups, sections and automation on the arrangement timeline.
 
 The timeline is the song from left to right. Each row is a track; each block on it is a clip.
 
@@ -28,7 +28,13 @@ Press the ruler or an empty spot to put the playhead there; hold <kbd>Shift</kbd
 | Mute | <kbd>0</kbd> |
 | Open in the editor | Double-click, or <kbd>Enter</kbd> |
 
+## Play a recording with an instrument
+
+Hum, sing or beatbox, then press the microphone on the track and choose an instrument. A violin, a bass or a drum kit plays what you recorded, with your slides, vibrato and loudness. The recording stays underneath, and the **Voice** switch brings it back. **Performance** sets how closely the instrument follows you: tuning, slides, vibrato, dynamics, timing and octave. Notes you change by hand stay changed when you turn a setting or pick another instrument.
+
 ## Speed and tempo
+
+A recording keeps its own speed when you change the tempo, unless it is set to follow. After a change, a note at the bottom of the window says what happened and has one button to do the other. To choose for one clip, right-click it and open **Speed**. New recordings can follow from the start: turn on **New recordings follow the tempo** in the metronome options.
 
 An audio clip can be stretched with the stretch tool (<kbd>E</kbd>), with or without its pitch. Right-click it to sync a loop to the tempo of the song, or to play it at half or double speed.
 
@@ -36,9 +42,15 @@ An audio clip can be stretched with the stretch tool (<kbd>E</kbd>), with or wit
 
 Snapping follows the grid, clip edges and markers. Toggle it with <kbd>S</kbd>.
 
-## Nested clips and groups
+## Timelines inside the song
 
-Select clips and press <kbd>⌘</kbd> <kbd>Alt</kbd> <kbd>G</kbd> to fold them into one **nested clip**. Reuse it like any clip; double-click to edit inside, with a breadcrumb back (<kbd>Esc</kbd>). <kbd>⌘</kbd> <kbd>G</kbd> on tracks makes a **group**: a bus you can put effects on.
+A song is a timeline, and it can hold others. Select clips and press <kbd>⌘</kbd> <kbd>Alt</kbd> <kbd>G</kbd> to turn them into a **timeline** of their own: one clip plays it, and double-click opens it. Or start an empty one from the menu beside **Song**, which lists them all and shows where you are.
+
+- Copies of the clip play the same timeline, so a change shows in all of them. **Make unique** (<kbd>⌘</kbd> <kbd>Alt</kbd> <kbd>U</kbd>) gives one copy its own.
+- Tempo, meter and scale follow the song until you set them inside. Then that timeline has its own.
+- One that is not placed anywhere stays in the song file: a sketch, another version, the next song of an album.
+
+<kbd>⌘</kbd> <kbd>G</kbd> on tracks makes a **group**: a bus you can put effects on.
 
 ## Sections
 
@@ -54,4 +66,4 @@ Press <kbd>A</kbd> to show automation lanes. Any parameter (volume, pan, sends, 
 
 ---
 
-← [Your songs](home.md) · [All docs](README.md) · [Note editor (piano roll)](editor.md) →
+← [Coming from another app](other-apps.md) · [All docs](README.md) · [Note editor (piano roll)](editor.md) →

@@ -8,13 +8,13 @@
 
 <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-mac-arm64.dmg"><img src="images/mac.png" alt="Download for Mac" width="170"></a> <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-win-x64.exe"><img src="images/windows.png" alt="Download for Windows" width="186"></a> <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-linux-x86_64.AppImage"><img src="images/linux.png" alt="Download for Linux" width="170"></a>
 
-**[Website](https://meloband.com)** · **[Docs](docs/README.md)** · **[What is new in 0.7.0](CHANGELOG.md)** · **[All downloads](#download)** · **[Report a bug](https://github.com/novincode/meloband/issues)**
+**[Website](https://meloband.com)** · **[Docs](docs/README.md)** · **[What is new in 0.8.0](CHANGELOG.md)** · **[All downloads](#download)** · **[Report a bug](https://github.com/novincode/meloband/issues)**
 
 </div>
 
 ---
 
-MeloBand is a creative music studio for writing, recording, mixing and performing whole songs. It has a timeline, a note editor, real notation, a mixer, **136 instruments** and **24 effects**. No account is needed, and your songs stay on your device.
+MeloBand is a creative music studio for writing, recording, mixing and performing whole songs. It has a timeline, a note editor, real notation, a mixer, **146 instruments** and **26 effects**. No account is needed, and your songs stay on your device.
 
 ## What you can do with it
 
@@ -64,7 +64,7 @@ Float any panel, or move it to another display. It keeps playing, moving and ans
 
 ### Start from a finished song
 
-32 productions come with the studio, from orchestral trap to bossa nova and Persian house. Open one, see how it was built, and change anything.
+43 productions come with the studio, from orchestral trap to bossa nova and Persian house. Open one, see how it was built, and change anything.
 
 <img src="images/library.webp" alt="The library of songs made in MeloBand">
 
@@ -106,10 +106,11 @@ What the app adds to the studio at [app.meloband.com](https://app.meloband.com):
 - [Desktop app](docs/desktop.md) · MeloBand for Mac, Windows and Linux: song files, a native menu, buffer size and windows on every screen.
 - [Panels, windows and screens](docs/windows.md) · Fill the screen with one panel, float it, or move it to a second display.
 - [Your songs](docs/home.md) · Keep songs in folders, select many at once, cut, copy and paste them, and get back what you threw away.
+- [Coming from another app](docs/other-apps.md) · Open Ableton Live, Cubase, Studio One and Bitwig projects in MeloBand, bring a song over from FL Studio or Logic, and make a video for it.
 
 **Make music**
 
-- [Timeline and arrangement](docs/timeline.md) · Tracks, clips, nested sequences, groups, sections and automation on the arrangement timeline.
+- [Timeline and arrangement](docs/timeline.md) · Tracks, clips, timelines inside timelines, groups, sections and automation on the arrangement timeline.
 - [Note editor (piano roll)](docs/editor.md) · Draw, edit and transform notes; chord stamps, scale lock, quantize, humanize and velocity.
 - [Beat maker (step sequencer)](docs/beat.md) · Program drums on a step grid with kit pad names, swing and the rhythm bank.
 - [Score and notation](docs/score.md) · See and write your notes as engraved music, with pen and keyboard input, and export MusicXML and PDF.
@@ -121,7 +122,7 @@ What the app adds to the studio at [app.meloband.com](https://app.meloband.com):
 **Shape the sound**
 
 - [Mixer and effects](docs/mixer.md) · Channel strips, dB faders, sends and returns, groups, device chains and the effects list.
-- [Instruments and library](docs/library.md) · Browse instruments, effects, scales and rhythms, use the sound folders on your computer, and hear everything before you add it.
+- [Instruments and library](docs/library.md) · Keep your sounds, notes and presets in folders, drop in sample packs, and browse every instrument and effect.
 - [World scales and microtones](docs/world-scales.md) · Maqam, dastgah, makam, raga, gamelan and more, with real microtones, on native instruments.
 - [EQ, dynamics, Room and Spectral Editor](docs/sound-tools.md) · The large live pictures: shape a sound by dragging what you see.
 - [Perform](docs/perform.md) · Play your own song live. Leap between sections on the beat, cut channels, sweep a filter, kill bands, roll and throw echoes, without changing the song.
@@ -129,11 +130,11 @@ What the app adds to the studio at [app.meloband.com](https://app.meloband.com):
 
 **Agents**
 
-- [AI agents and MCP](docs/agents.md) · Connect Claude Code, Codex or any MCP client and compose with it in your open project.
+- [AI agents and MCP](docs/agents.md) · Connect ChatGPT, Claude, Cursor or any other AI to your open song with one link, and make music together.
 
 **Reference**
 
-- [Export](docs/export.md) · Export the mix as WAV, stems per track, MIDI, MusicXML, PDF or the project file.
+- [Export](docs/export.md) · Export the mix as WAV, FLAC, MP3 or M4A, stems per track, a video, MIDI, MusicXML, PDF or the song file.
 - [Keyboard shortcuts](docs/shortcuts.md) · Every default shortcut in the studio, and what the arrows do in each panel. All of them can be changed.
 
 ## Free and Pro

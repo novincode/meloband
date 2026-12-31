@@ -23,6 +23,16 @@ Drag the points. You hear the result each time you let go.
 
 The knobs under the picture set the same things by number, and add **vibrato** with its speed.
 
+## See it play
+
+While the song plays, or while you play the keys, every note runs along the picture as a point with its name. A short note falls off early, and the next one starts again from the left. Its echoes follow as smaller points, each fainter than the last.
+
+## The whole sound
+
+Opened as a window, Sound shape is a workshop for the track's sound. Beside the picture is a landscape of the last two seconds, from low to high: drag it to look from another side, or switch to **Wave**. Below are the instrument's own controls and keys to play.
+
+The synth has two oscillators, FM, noise, drive, three kinds of filter, and slow movement for pitch, filter and loudness. Start from a sound such as *Reese*, *Glass bell* or *Aurora*, change it, and save it as a [preset](library.md) of your own.
+
 ## Pedal
 
 **Pedal** holds every note to the end of its bar, as a pianist does with a foot.
