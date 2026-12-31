@@ -1,0 +1,41 @@
+# Builds the desktop apps for Mac, Windows and Linux and puts them on a draft release.
+# Started by `pnpm release`, which sends one small file (kit.tgz: the built studio without its sounds). The sounds come from the live app.
+name: Desktop apps
+run-name: Desktop apps ${{ inputs.version }}
+on:
+  workflow_dispatch:
+    inputs:
+      version: { description: "Version, no leading v", required: true }
+permissions:
+  contents: write
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: macos-latest, args: "--mac -c.mac.identity=-" }
+          - { os: windows-latest, args: "--win" }
+          - { os: ubuntu-latest, args: "--linux" }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    defaults: { run: { shell: bash } }
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: v${{ inputs.version }}
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Fetch the kit
+        run: gh release download "$TAG" -p kit.tgz && tar xzf kit.tgz && rm kit.tgz
+      - name: Fetch the sounds
+        run: node desktop/build/sounds.mjs
+      - name: Build
+        working-directory: desktop
+        run: npm install --no-audit --no-fund && npx electron-builder ${{ matrix.args }} --publish never
+      - name: Put them on the release
+        working-directory: desktop/dist
+        run: |
+          shopt -s nullglob
+          gh release upload "$TAG" --clobber *.dmg *.zip *.exe *.AppImage *.deb *.blockmap latest*.yml
