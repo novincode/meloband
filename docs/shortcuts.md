@@ -94,12 +94,12 @@ They mean the same in every panel. Alone they only look around: nothing in the s
 
 | Action | Shortcut |
 |---|---|
-| Instruments | <kbd>⌘</kbd> <kbd>1</kbd> |
+| Sounds | <kbd>⌘</kbd> <kbd>1</kbd> |
 | Library | <kbd>⌘</kbd> <kbd>6</kbd> |
 | Agent | <kbd>⌘</kbd> <kbd>2</kbd> |
 | Chords & theory | <kbd>⌘</kbd> <kbd>3</kbd> |
 | Project & arrangement | <kbd>⌘</kbd> <kbd>4</kbd> |
-| Inspector | <kbd>⌘</kbd> <kbd>5</kbd> |
+| Details | <kbd>⌘</kbd> <kbd>5</kbd> |
 | Note editor | <kbd>Alt</kbd> <kbd>1</kbd> |
 | Score | <kbd>Alt</kbd> <kbd>0</kbd> |
 | Drum steps | <kbd>Alt</kbd> <kbd>2</kbd> |
@@ -120,6 +120,7 @@ They mean the same in every panel. Alone they only look around: nothing in the s
 | Zoom to fit | <kbd>⌘</kbd> <kbd>0</kbd> |
 | Show automation | <kbd>A</kbd> |
 | Full screen | <kbd>F</kbd> or <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>F</kbd> |
+| Close this window or panel | <kbd>⌘</kbd> <kbd>W</kbd> or <kbd>Alt</kbd> <kbd>W</kbd> |
 | Focus clip | <kbd>⇧</kbd> <kbd>Tab</kbd> |
 | Perform (DJ) | <kbd>⇧</kbd> <kbd>D</kbd> |
 | Bigger interface | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>=</kbd> |
@@ -130,7 +131,7 @@ They mean the same in every panel. Alone they only look around: nothing in the s
 | Action | Shortcut |
 |---|---|
 | Add track | <kbd>⇧</kbd> <kbd>T</kbd> or <kbd>⌘</kbd> <kbd>T</kbd> |
-| New microphone track | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>U</kbd> |
+| New voice track | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>U</kbd> |
 | Solo | <kbd>⇧</kbd> <kbd>S</kbd> |
 
 ## File
@@ -138,7 +139,7 @@ They mean the same in every panel. Alone they only look around: nothing in the s
 | Action | Shortcut |
 |---|---|
 | New project | <kbd>⌘</kbd> <kbd>Alt</kbd> <kbd>N</kbd> |
-| World Scales | <kbd>Alt</kbd> <kbd>8</kbd> |
+| Scales | <kbd>Alt</kbd> <kbd>8</kbd> |
 | All projects | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>O</kbd> |
 | Open | <kbd>⌘</kbd> <kbd>O</kbd> |
 | Save | <kbd>⌘</kbd> <kbd>S</kbd> |

@@ -2,7 +2,7 @@
 
 MeloBand for Mac, Windows and Linux: song files, a native menu, buffer size and windows on every screen.
 
-The desktop app is the whole studio as a program on your computer. It opens with no connection. Sampled instruments download the first time you use them and work offline after that.
+The desktop app is the whole studio as a program on your computer. It opens with no connection. The recordings of the songs on Home download the first time you play them and work offline after that.
 
 [Download MeloBand](https://meloband.com/download)
 

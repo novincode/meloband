@@ -8,13 +8,13 @@
 
 <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-mac-arm64.dmg"><img src="images/mac.png" alt="Download for Mac" width="170"></a> <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-win-x64.exe"><img src="images/windows.png" alt="Download for Windows" width="186"></a> <a href="https://github.com/novincode/meloband/releases/latest/download/MeloBand-linux-x86_64.AppImage"><img src="images/linux.png" alt="Download for Linux" width="170"></a>
 
-**[Website](https://meloband.com)** · **[Docs](docs/README.md)** · **[What is new in 0.8.0](CHANGELOG.md)** · **[All downloads](#download)** · **[Report a bug](https://github.com/novincode/meloband/issues)**
+**[Website](https://meloband.com)** · **[Docs](docs/README.md)** · **[What is new in 0.9.0](CHANGELOG.md)** · **[All downloads](#download)** · **[Report a bug](https://github.com/novincode/meloband/issues)**
 
 </div>
 
 ---
 
-MeloBand is a creative music studio for writing, recording, mixing and performing whole songs. It has a timeline, a note editor, real notation, a mixer, **146 instruments** and **26 effects**. No account is needed, and your songs stay on your device.
+MeloBand is a creative music studio for writing, recording, mixing and performing whole songs. It has a timeline, a note editor, real notation, a mixer, **149 instruments** and **26 effects**. No account is needed, and your songs stay on your device.
 
 ## What you can do with it
 

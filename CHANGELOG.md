@@ -1,5 +1,41 @@
 # Changelog
 
+## [0.9.0](https://github.com/novincode/meloband/releases/tag/v0.9.0) · A calmer studio
+
+<sub>2027-01-01</sub>
+
+### New
+- **Shape any sound.** Right-click a key, a pad, a row or a clip and choose Edit this sound. A drum opens with its own wave: drag it to change length and pitch.
+- **A sampler.** Play any recording on the keys, and split a drum kit into tracks.
+- **Several videos in one song**, with templates, layers on a canvas you can zoom, and a calmer window.
+- **Scales you can turn.** Go round the circle and on into the next octave, play the steps with the number keys, and see every tradition's scales at a glance. The same circle is on our scale pages.
+- **Patterns with a length of their own.** Make a pattern longer with empty steps or with repeats.
+- **The ribbon reaches the whole piano**, and zooms like the keys.
+- **Report a bug** from the menu.
+
+### Better
+- Copies of a clip stand on their own. Make them a pattern when you want them to change together.
+- Volume and left/right dials are empty at 0 and only show how far you turned them. The master has left and right too.
+- New home, mixer, track heads, menus and console.
+- The tuner hears down to the lowest piano key, and the spectrum names the note that is sounding.
+- New voice tracks start clearer: less mud, softer S sounds, a little air.
+
+### Fixed
+- Songs keep playing when the studio is in the background.
+- The scale window plays your track's own sound, with its effects, for as long as you hold.
+- The top bar no longer runs into its buttons on a phone.
+
+## [0.8.1](https://github.com/novincode/meloband/releases/tag/v0.8.1) · Lighter to get, quicker to greet you
+
+<sub>2026-12-31</sub>
+
+### New
+- **Surge.** A wide chord whose pulse runs faster and slower again inside every note, opening as it goes, with Surge Bass, a deep sine, to put under it. In any synth: Movement, then Rush.
+
+### Better
+- **Something to look at while it loads.** The logo writes itself, then the studio appears in outline, with your own panels where you left them.
+- **Smaller desktop downloads.** The recordings of the songs on Home are no longer packed in. Each one comes the first time you play it and stays on your computer after that.
+
 ## [0.8.0](https://github.com/novincode/meloband/releases/tag/v0.8.0) · Instruments with a hand on them
 
 <sub>2026-12-31</sub>
